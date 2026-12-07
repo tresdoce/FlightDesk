@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Avisos del FlightBox</title>
-<meta name="description" content="Activá las notificaciones de tu FlightBox en este celular.">
+<title>Avisos del FlightDesk</title>
+<meta name="description" content="Activá las notificaciones de tu FlightDesk en este celular.">
 <meta name="theme-color" content="#05070b">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="FlightBox">
+<meta name="apple-mobile-web-app-title" content="FlightDesk">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icono-180.png">
@@ -40,21 +40,21 @@ a{color:var(--accent)}
 </head>
 <body>
 <main>
-  <div class="marca"><img src="icono-192.png" alt="">FlightBox</div>
+  <div class="marca"><img src="icono-192.png" alt="">FlightDesk</div>
   <div class="kick">Avisos en el celular</div>
-  <h1>Enterate de lo que pasa en tu cielo.</h1>
-  <p>Cuando tu FlightBox vea algo especial, te llega una notificación a este celular.</p>
+  <h1>Activá los avisos de tu FlightDesk</h1>
+  <p>Conectá el celular al mismo Wi-Fi que el FlightDesk y permití las notificaciones para terminar la vinculación.</p>
 
-  <div class="equipo"><div class="ic">📟</div><div><b id="nombre">Tu FlightBox</b><small id="estado">Listo para vincular</small></div></div>
-  <ul><li>Emergencias, militares y aeronaves raras</li><li>Batería baja</li><li>Versión nueva instalada</li></ul>
+  <div class="equipo"><div class="ic">📟</div><div><b id="nombre">Tu FlightDesk</b><small id="estado">Listo para vincular</small></div></div>
+  <ul><li>Emergencias, aeronaves militares, raras y vuelos muy bajos</li><li>Batería baja</li><li>Versión nueva instalada</li></ul>
 
   <button id="activar" type="button">Activar avisos</button>
 
-  <div id="ios" class="nota ios hidden">📱 <span>En iPhone: tocá <b>Compartir › Agregar a inicio</b>, abrí <b>FlightBox</b> desde la pantalla de inicio y tocá <b>Activar avisos</b>.</span></div>
-  <div id="sinqr" class="nota error hidden">⚠️ <span>Abrí esta página escaneando el código QR de <b>Ajustes › Avisos en el celular</b>, en la página de tu FlightBox.</span></div>
+  <div id="ios" class="nota ios hidden">📱 <span>En iPhone: tocá <b>Compartir › Agregar a inicio</b>, abrí <b>FlightDesk</b> desde la pantalla de inicio y tocá <b>Activar avisos</b>.</span></div>
+  <div id="sinqr" class="nota error hidden">⚠️ <span>Abrí esta página escaneando el código QR de <b>Ajustes › Avisos en el celular</b>, en la página de tu FlightDesk.</span></div>
   <div id="nosoporta" class="nota error hidden">⚠️ <span>Este navegador no recibe notificaciones. Probá con Chrome, Edge, Firefox o Safari actualizados.</span></div>
   <div id="error" class="nota error hidden">⚠️ <span id="errortxt"></span></div>
-  <div id="volviendo" class="nota ok hidden">✅ <span>Listo. Volviendo a la página de tu FlightBox para terminar…</span></div>
+  <div id="volviendo" class="nota ok hidden">✅ <span>Permiso concedido. Volviendo a tu FlightDesk para terminar la vinculación…</span></div>
 </main>
 
 <script>
@@ -64,8 +64,8 @@ const $ = (id) => document.getElementById(id);
 const q = new URLSearchParams(location.search);
 let datos = { k: q.get("k"), e: q.get("e"), n: q.get("n") };
 try {
-  if (datos.k && datos.e) localStorage.setItem("flightbox-avisos", JSON.stringify(datos));
-  else datos = JSON.parse(localStorage.getItem("flightbox-avisos") || "{}");
+  if (datos.k && datos.e) localStorage.setItem("flightdesk-avisos", JSON.stringify(datos));
+  else datos = JSON.parse(localStorage.getItem("flightdesk-avisos") || "{}");
 } catch (_) {}
 
 const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
@@ -82,7 +82,7 @@ else if (!soporta) { mostrar("nosoporta"); boton.disabled = true; }
 const b64aBytes = (s) => { const b = atob(s.replace(/-/g, "+").replace(/_/g, "/") + "===".slice((s.length + 3) % 4)); return Uint8Array.from(b, (c) => c.charCodeAt(0)); };
 const aB64url = (txt) => btoa(unescape(encodeURIComponent(txt))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
 
-// Un nombre para reconocerlo en la lista del FlightBox: "iPhone", "Chrome en Android", "Safari en Mac"…
+// Un nombre para reconocerlo en la lista del FlightDesk: "iPhone", "Chrome en Android", "Safari en Mac"…
 function nombreCelular() {
   const u = navigator.userAgent;
   const so = /iPhone/.test(u) ? "iPhone" : /iPad/.test(u) || ios ? "iPad" : /Android/.test(u) ? "Android" : /Mac/.test(u) ? "Mac" : /Windows/.test(u) ? "Windows" : /Linux/.test(u) ? "Linux" : "";
@@ -113,7 +113,7 @@ boton.addEventListener("click", async () => {
     const j = sub.toJSON();
     const s = aB64url(JSON.stringify({ endpoint: j.endpoint, keys: { p256dh: j.keys.p256dh, auth: j.keys.auth } }));
     mostrar("volviendo");
-    // Vuelve al FlightBox con un link común (de HTTPS a la red local), que le entrega la suscripción
+    // Vuelve al FlightDesk con un link común (de HTTPS a la red local), que le entrega la suscripción
     location.href = `http://${datos.e}/api/push/add?s=${s}&n=${encodeURIComponent(nombreCelular())}`;
   } catch (e) {
     error("No se pudo activar: " + (e && e.message ? e.message : e) + ". Revisá que tengas Internet y probá de nuevo.");

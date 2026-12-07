@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[882],{4687:(e,n,s)=>{Promise.resolve().then(s.bind(s,7218))},7218:(e,n,s)=>{"use strict";s.d(n,{Redirige:()=>r});var i=s(2115);function r({destino:e}){return(0,i.useEffect)(()=>{window.location.replace(e)},[e]),null}}},e=>{e.O(0,[441,794,358],()=>e(e.s=4687)),_N_E=e.O()}]);

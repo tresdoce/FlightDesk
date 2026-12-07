@@ -1,7 +1,7 @@
 {
-  "name": "Avisos del FlightBox",
-  "short_name": "FlightBox",
-  "description": "Notificaciones de tu FlightBox: aeronaves especiales, batería y versiones nuevas.",
+  "name": "Avisos del FlightDesk",
+  "short_name": "FlightDesk",
+  "description": "Notificaciones de tu FlightDesk: aeronaves especiales, batería y versiones nuevas.",
   "display": "standalone",
   "background_color": "#05070b",
   "theme_color": "#05070b",

@@ -1,17 +1,17 @@
-<p align="center"><img src="header.png" alt="FlightBox: el cielo de tu casa, en tu escritorio" width="100%"></p>
+<p align="center"><img src="header.png" alt="FlightDesk: el cielo de tu casa, en tu escritorio" width="100%"></p>
 
 <p align="center">
-  <a href="https://tresdoce.github.io/FlightBox/"><b>Sitio</b></a> ·
-  <a href="https://github.com/tresdoce/FlightBox/releases/latest/download/flightboxos.bin">Descargar FlightBoxOS</a> ·
-  <a href="https://tresdoce.github.io/FlightBox/guia-flightbox.pdf">Guía de uso</a> ·
-  <a href="https://github.com/tresdoce/FlightBox/releases">Novedades</a>
+  <a href="https://tresdoce.github.io/FlightDesk/"><b>Sitio</b></a> ·
+  <a href="https://tresdoce.github.io/FlightDesk/#descargas">Descargar FlightDeskOS</a> ·
+  <a href="https://tresdoce.github.io/FlightDesk/guia-flightdesk.pdf">Guía de uso</a> ·
+  <a href="https://github.com/tresdoce/FlightDesk/releases">Novedades</a>
 </p>
 
-# FlightBox
+# FlightDesk
 
 Un radar de escritorio: una pantalla chica que muestra en vivo cada aeronave que pasa cerca de tu casa. De dónde viene, a dónde va, a qué altura vuela, qué modelo es y hasta su foto. Cuando no pasa ninguna, te muestra la hora, el clima del aeropuerto más cercano y un radar buscando aeronaves.
 
-<p align="center"><img src="flightbox.jpg" alt="FlightBox en su base mostrando un vuelo de Aeroparque a Bariloche" width="640"></p>
+<p align="center"><img src="flightdesk.jpg" alt="FlightDesk en su base mostrando un vuelo de Aeroparque a Bariloche" width="640"></p>
 
 ## Qué muestra
 
@@ -22,7 +22,7 @@ Un radar de escritorio: una pantalla chica que muestra en vivo cada aeronave que
 | **Los datos** | Altitud, velocidad, rumbo, distancia y squawk, con un radar |
 | **Sin tráfico** | La hora, el clima del aeropuerto más cercano y un radar buscando aeronaves |
 
-Todo se configura desde el celular: Wi-Fi, ubicación, distancia, modo noche, filtros y avisos. Tiene batería para unas 2 horas sin cable y carga por USB-C.
+Todo se configura desde el celular: Wi-Fi, ubicación, distancia, modo noche, filtros y avisos. Podés ver el álbum de avistajes y vincular el celular para recibir notificaciones. La autonomía estimada es de unas 2 horas sin cable y la carga es por USB-C.
 
 ## Controles y luz
 
@@ -30,11 +30,11 @@ Mirándolo de frente: el USB-C a la izquierda, el interruptor en el costado dere
 
 | Control | Qué hace |
 |---|---|
-| Interruptor del costado | Prende y apaga el FlightBox |
+| Interruptor del costado | Prende y apaga el FlightDesk |
 | BOOT, toque corto | Muestra el QR para abrir la configuración |
-| BOOT, 3 segundos | Abre la red FlightBox para cambiar de Wi-Fi |
+| BOOT, 3 segundos | Abre la red FlightDesk para cambiar de Wi-Fi |
 | BOOT, 10 segundos | Vuelve a como vino de fábrica |
-| RESET (con un clip) | Reinicia el FlightBox |
+| RESET (con un clip) | Reinicia el FlightDesk |
 
 La luz se ve por la ranura de arriba:
 
@@ -49,24 +49,26 @@ La luz se ve por la ranura de arriba:
 ## Primeros pasos
 
 1. Prendelo con el interruptor del costado (o enchufalo al USB-C).
-2. En la pantalla aparece un código QR: escanealo con el celular y conectate a la red **FlightBox**.
+2. En la pantalla aparece un código QR: escanealo con el celular y conectate a la red **FlightDesk**.
 3. Elegí tu Wi-Fi y terminá la configuración en la página que se abre.
 
-El detalle completo, qué significa cada luz y qué hacer si algo no anda están en la **[guía de uso (PDF)](https://tresdoce.github.io/FlightBox/guia-flightbox.pdf)**.
+El detalle completo, qué significa cada luz y qué hacer si algo no anda están en la **[guía de uso (PDF)](https://tresdoce.github.io/FlightDesk/guia-flightdesk.pdf)**.
 
 ## Actualizaciones
 
-El firmware del FlightBox se llama **FlightBoxOS** y **se actualiza solo** por Internet, una vez por día, cuando no pasa ninguna aeronave o de noche.
+El firmware del FlightDesk se llama **FlightDeskOS** y **se actualiza solo** por Internet cuando hay una versión nueva y no pasa ninguna aeronave o es de noche.
 
-Si alguna vez lo necesitás, también lo podés instalar con una tarjeta microSD:
+Para instalar por USB, abrí *Descargas* en el sitio desde Chrome o Edge en una computadora, conectá el FlightDesk y elegí la versión.
 
-1. Bajá [`flightboxos.bin`](https://github.com/tresdoce/FlightBox/releases/latest/download/flightboxos.bin) (siempre es la última versión).
+Para instalar con una tarjeta microSD:
+
+1. Elegí una versión en *Descargas* del sitio y bajá `flightdeskos.bin`.
 2. Copialo a una microSD (FAT32), suelto y con ese nombre exacto.
-3. Apagá el FlightBox, sacalo de la base y corré la tapa de atrás hacia abajo. La tarjeta va en el lector, debajo de la batería (se despega).
+3. Apagá el FlightDesk, sacalo de la base y corré la tapa de atrás hacia abajo. La tarjeta va en el lector, debajo de la batería (se despega).
 4. Prendelo: se reinicia solo con la versión nueva.
 
-Qué cambió en cada versión: [novedades de cada versión](https://github.com/tresdoce/FlightBox/releases).
+Qué cambió en cada versión: [novedades de cada versión](https://github.com/tresdoce/FlightDesk/releases).
 
 ---
 
-<sub>Los datos de las aeronaves vienen de [OpenSky Network](https://opensky-network.org). Este repositorio publica solo las versiones de FlightBoxOS y el sitio.</sub>
+<sub>Los datos de las aeronaves vienen de [adsb.fi](https://adsb.fi), [adsb.lol](https://adsb.lol) y [OpenSky Network](https://opensky-network.org). Este repositorio publica solo las versiones de FlightDeskOS y el sitio.</sub>

@@ -1,5 +1,5 @@
 {
-  "name": "FlightBoxOS",
+  "name": "FlightDeskOS",
   "version": "1.0.0",
   "new_install_prompt_erase": true,
   "builds": [
@@ -19,7 +19,7 @@
           "offset": 57344
         },
         {
-          "path": "flightboxos.bin",
+          "path": "flightdeskos.bin",
           "offset": 65536
         }
       ]

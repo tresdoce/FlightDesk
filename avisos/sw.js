@@ -1,4 +1,4 @@
-// Service worker de los avisos del FlightBox: recibe el push que manda el equipo y muestra la notificación.
+// Service worker de los avisos del FlightDesk: recibe el push que manda el equipo y muestra la notificación.
 // El mensaje llega cifrado de punta a punta; el navegador lo descifra antes de pasárselo acá.
 // Formato: {"t": título, "b": texto, "u": link a la página del equipo, "g": etiqueta}
 
@@ -14,7 +14,7 @@ self.addEventListener("push", (e) => {
   }
   const avion = typeof d.g === "string" && d.g.startsWith("avion-");
   e.waitUntil(
-    self.registration.showNotification(d.t || "FlightBox", {
+    self.registration.showNotification(d.t || "FlightDesk", {
       body: d.b || "",
       icon: "icono-192.png",
       badge: "insignia.png",
@@ -26,7 +26,7 @@ self.addEventListener("push", (e) => {
   );
 });
 
-// Tocar el aviso abre la página del FlightBox (funciona si el celular está en el mismo Wi-Fi)
+// Tocar el aviso abre la página del FlightDesk (funciona si el celular está en el mismo Wi-Fi)
 self.addEventListener("notificationclick", (e) => {
   e.notification.close();
   const u = e.notification.data && e.notification.data.u;
