@@ -4,8 +4,11 @@ Las entradas usan Conventional Commits, con el formato `tipo(alcance): descripci
 Cada versión tiene una sección `## [X.Y.Z]` que la publicación copia a las notas de release.
 El historial incluye los merges y las pruebas para que también queden registrados los cambios intermedios.
 
-## [Sin publicar]
+## [1.0.0] - 2026-12-06
 
+### Firmware actualizado con la misma versión
+
+- build(firmware): reemplazar el binario y el instalador USB de v1.0.0 con la compilación del commit `e70248f`.
 - feat(producto): renombrar el firmware, la web y la carcasa a FlightDesk, con el grabado, las guías y las imágenes actualizadas.
 - feat(os): ampliar el álbum a 30 logros y mostrar cómo se consiguen y qué vuelo los desbloqueó.
 - feat(os): abrir la ficha de una aeronave desde el mapa o la lista y mostrarla en el equipo.
@@ -13,8 +16,6 @@ El historial incluye los merges y las pruebas para que también queden registrad
 - feat(sitio): renovar el recorrido de 224 cuadros, las capturas móviles y la selección de descargas desde GitHub.
 - fix(sitio): compilar los estilos de Tailwind en la exportación estática.
 - docs(release): publicar el changelog completo de FlightDeskOS v1.0.0.
-
-## [1.0.0] - 2026-12-06
 
 Primera versión de FlightDeskOS.
 
