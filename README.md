@@ -67,7 +67,7 @@ Para instalar con una tarjeta microSD:
 3. Apagá el FlightDesk, sacalo de la base y corré la tapa de atrás hacia abajo. La tarjeta va en el lector, debajo de la batería (se despega).
 4. Prendelo: se reinicia solo con la versión nueva.
 
-Qué cambió en cada versión: [novedades de cada versión](https://github.com/tresdoce/FlightDesk/releases).
+Qué cambió en cada versión: [changelog completo](CHANGELOG.md) y [releases de FlightDeskOS](https://github.com/tresdoce/FlightDesk/releases).
 
 ---
 
