@@ -13,7 +13,7 @@ Primera versión de FlightDeskOS.
 - feat(album): registrar avistajes, exportar la planilla y mostrar 30 logros con su descripción y el vuelo que los desbloqueó cuando está registrado.
 - feat(avisos): avisar sobre aeronaves especiales, batería baja y actualizaciones mediante la luz del equipo y notificaciones en el celular.
 - feat(actualizacion): instalar FlightDeskOS por USB, microSD o actualización automática cuando haya una versión más nueva.
-- feat(carcasa): publicar cuatro piezas STL con bordes redondeados, tapa deslizante, base y grabados FlightDesk. Incluir el plano y la guía de impresión para boquilla de 0,4 mm.
+- feat(carcasa): publicar seis piezas STL, con bandeja de batería y T integrada, guía de luz corta, tapa deslizante y base. Incluir el plano de dos láminas y la guía para boquilla de 0,4 mm.
 - feat(sitio): presentar el producto con un recorrido de 224 cuadros, capturas de la web del equipo y descargas con las versiones de GitHub.
 - fix(pages): publicar en www.flightdesk.com.ar con HTTPS obligatorio y redirigir las variantes del dominio a esa dirección.
 - docs(guias): incluir las guías de uso, armado y configuración de FlightDesk.

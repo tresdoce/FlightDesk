@@ -11,7 +11,7 @@
 
 Un radar de escritorio: una pantalla chica que muestra en vivo cada aeronave que pasa cerca de tu casa. De dónde viene, a dónde va, a qué altura vuela, qué modelo es y hasta su foto. Cuando no pasa ninguna, te muestra la hora, el clima del aeropuerto más cercano y un radar buscando aeronaves.
 
-<p align="center"><img src="flightdesk.jpg" alt="FlightDesk en su base mostrando un vuelo de Aeroparque a Bariloche" width="640"></p>
+<p align="center"><img src="flightdesk.jpg" alt="FlightDesk en su base, mostrando la hoja de la aeronave en el escritorio" width="640"></p>
 
 ## Qué muestra
 
@@ -26,7 +26,7 @@ Todo se configura desde el celular: Wi-Fi, ubicación, distancia, modo noche, fi
 
 ## Controles y luz
 
-Mirándolo de frente: el USB-C a la izquierda, el interruptor en el costado derecho, el botón **BOOT** (naranja) arriba y el orificio de **RESET** abajo.
+La carcasa mide **43,3 × 28,3 × 22,7 mm**. De frente, el USB-C queda a la izquierda y el interruptor en el costado derecho. El botón **BOOT** naranja está arriba y el orificio de **RESET** abajo.
 
 | Control | Qué hace |
 |---|---|
@@ -64,7 +64,7 @@ Para instalar con una tarjeta microSD:
 
 1. Elegí una versión en *Descargas* del sitio y bajá `flightdeskos.bin`.
 2. Copialo a una microSD (FAT32), suelto y con ese nombre exacto.
-3. Apagá el FlightDesk, sacalo de la base y corré la tapa de atrás hacia abajo. La tarjeta va en el lector, debajo de la batería (se despega).
+3. Apagá el FlightDesk, sacalo de la base y corré la tapa de atrás hacia abajo. Liberá ambos clips y retirá la bandeja con la batería para acceder al lector.
 4. Prendelo: se reinicia solo con la versión nueva.
 
 Qué cambió en cada versión: [changelog completo](CHANGELOG.md) y [releases de FlightDeskOS](https://github.com/tresdoce/FlightDesk/releases).
