@@ -1,9 +1,9 @@
 <p align="center"><img src="header.png" alt="FlightDesk: el cielo de tu casa, en tu escritorio" width="100%"></p>
 
 <p align="center">
-  <a href="https://flightdesk.com.ar/"><b>Sitio</b></a> ·
-  <a href="https://flightdesk.com.ar/#descargas">Descargar FlightDeskOS</a> ·
-  <a href="https://flightdesk.com.ar/guia-flightdesk.pdf">Guía de uso</a> ·
+  <a href="https://www.flightdesk.com.ar/"><b>Sitio</b></a> ·
+  <a href="https://www.flightdesk.com.ar/#descargas">Descargar FlightDeskOS</a> ·
+  <a href="https://www.flightdesk.com.ar/guia-flightdesk.pdf">Guía de uso</a> ·
   <a href="https://github.com/tresdoce/FlightDesk/releases">Novedades</a>
 </p>
 
@@ -52,7 +52,7 @@ La luz se ve por la ranura de arriba:
 2. En la pantalla aparece un código QR: escanealo con el celular y conectate a la red **FlightDesk**.
 3. Elegí tu Wi-Fi y terminá la configuración en la página que se abre.
 
-El detalle completo, qué significa cada luz y qué hacer si algo no anda están en la **[guía de uso (PDF)](https://flightdesk.com.ar/guia-flightdesk.pdf)**.
+El detalle completo, qué significa cada luz y qué hacer si algo no anda están en la **[guía de uso (PDF)](https://www.flightdesk.com.ar/guia-flightdesk.pdf)**.
 
 ## Actualizaciones
 
