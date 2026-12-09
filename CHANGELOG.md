@@ -22,7 +22,7 @@ Primera versión de FlightDeskOS.
 - docs(guias): actualizar el catálogo y las guías de uso y armado. Indicar la orientación, las capas, el relleno y los soportes por pieza para boquilla de 0,4 mm. Los STL se imprimen al 100 % con la placa indicada. La guía de uso entra en dos páginas A4 e identifica BOOT y RST por su ubicación.
 
 <details>
-<summary>Historial de desarrollo (67 commits)</summary>
+<summary>Historial de desarrollo (68 commits)</summary>
 
 - `cd0b0d0` chore: first commit
 - `271a2ee` docs: separar documentación técnica y ajustar la action de publicación
@@ -91,5 +91,6 @@ Primera versión de FlightDeskOS.
 - `742b379` fix(guias): ajustar la guía de uso a dos páginas A4
 - `8917d48` docs(guias): ubicar el botón RST junto al BOOT
 - `e0844c4` docs(guias): identificar BOOT por su ubicación
+- `38dabeb` docs(release): consolidar el changelog de FlightDeskOS v1.0.0
 
 </details>

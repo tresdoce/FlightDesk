@@ -22,19 +22,21 @@ Un radar de escritorio: una pantalla chica que muestra en vivo cada aeronave que
 | **Los datos** | Altitud, velocidad, rumbo, distancia y squawk, con un radar |
 | **Sin tráfico** | La hora, el clima del aeropuerto más cercano y un radar buscando aeronaves |
 
-Todo se configura desde el celular: Wi-Fi, ubicación, distancia, modo noche, filtros y avisos. Podés ver el álbum de avistajes y vincular el celular para recibir notificaciones. La autonomía estimada es de unas 2 horas sin cable y la carga es por USB-C.
+Todo se configura desde el celular: Wi-Fi, ubicación, radio de 5 a 500 km, modo noche, filtros y avisos. Podés ver el álbum de avistajes y vincular el celular para recibir notificaciones. La autonomía estimada es de unas 2 horas sin cable y la carga es por USB-C.
+
+Para consultar un radio superior a 463 km, elegí **OpenSky** en Ajustes › Avanzado › Fuente de datos.
 
 ## Controles y luz
 
-La carcasa mide **43,3 × 28,3 × 22,7 mm**. De frente, el USB-C queda a la izquierda y el interruptor en el costado derecho. El botón **BOOT** naranja está arriba y el orificio de **RESET** abajo.
+La carcasa mide **43,3 × 28,3 × 22,7 mm**. De frente, el USB-C queda a la izquierda y el interruptor en el costado derecho. El botón **BOOT** está arriba y el orificio de **RST (RESET)**, abajo.
 
 | Control | Qué hace |
 |---|---|
 | Interruptor del costado | Prende y apaga el FlightDesk |
 | BOOT, toque corto | Muestra el QR para abrir la configuración |
-| BOOT, 3 segundos | Abre la red FlightDesk para cambiar de Wi-Fi |
-| BOOT, 10 segundos | Vuelve a como vino de fábrica |
-| RESET (con un clip) | Reinicia el FlightDesk |
+| BOOT, 3 seg. | Abre la red FlightDesk para cambiar de Wi-Fi |
+| BOOT, 10 seg. | Vuelve a como vino de fábrica |
+| RST (con un clip) | Reinicia el FlightDesk sin borrar los ajustes |
 
 La luz se ve por la ranura de arriba:
 
