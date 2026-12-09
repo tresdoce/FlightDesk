@@ -13,7 +13,10 @@ Primera versión de FlightDeskOS.
 - feat(album): registrar avistajes, exportar la planilla y mostrar 30 logros con su descripción y el vuelo que los desbloqueó cuando está registrado.
 - feat(avisos): avisar sobre aeronaves especiales, batería baja y actualizaciones mediante la luz del equipo y notificaciones en el celular.
 - feat(actualizacion): instalar FlightDeskOS por USB, microSD o actualización automática cuando haya una versión más nueva.
-- feat(carcasa): publicar seis piezas STL, con bandeja de batería y T integrada, guía de luz corta, tapa deslizante y base. Incluir el plano de dos láminas y la guía para boquilla de 0,4 mm.
+- feat(carcasa): publicar seis piezas STL para la Waveshare ESP32-S3-LCD-1.47B, con marco simétrico, tapa deslizante, interruptor embutido y base.
+- fix(carcasa): simplificar la bandeja de la batería 602030, cotejar los cuatro apoyos M2 con el STEP de Waveshare y despejar el recorrido de los clips. La T integrada retiene la batería con holgura.
+- feat(carcasa): acoplar la guía de luz corta al canto del acrílico y documentar el conjunto en un plano de dos láminas.
 - feat(sitio): presentar el producto con un recorrido de 224 cuadros, capturas de la web del equipo y descargas con las versiones de GitHub.
+- fix(sitio): regenerar los renders con la carcasa de 43,3 × 28,3 × 22,7 mm y centrar visualmente el frente negro con el titular de portada.
 - fix(pages): publicar en www.flightdesk.com.ar con HTTPS obligatorio y redirigir las variantes del dominio a esa dirección.
-- docs(guias): incluir las guías de uso, armado y configuración de FlightDesk.
+- docs(guias): actualizar el catálogo y las guías de uso y armado. Indicar la orientación, las capas, el relleno y los soportes por pieza para boquilla de 0,4 mm. Los STL se imprimen al 100 % con la placa indicada.
